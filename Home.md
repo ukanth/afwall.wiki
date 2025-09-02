@@ -113,7 +113,7 @@ A quick overview of other Android firewalls and a short explanation how they're 
 
 Making Donations
 -------
-
+Donations - https://github.com/ukanth/afwall?tab=readme-ov-file#-making-donations
 
 Wiki cloning
 -------
