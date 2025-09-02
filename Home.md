@@ -16,7 +16,6 @@ Index
 * [Installation](#installation)
 * [Important Information](#important-information)
 * [Similar firewall solutions](#similar-firewall-solutions)
-* [Making Donations](#making-donations)
 * [Wiki cloning](#wiki-cloning)
 * [Feeds](#feeds)
 * [License](#license)
@@ -115,19 +114,6 @@ A quick overview of other Android firewalls and a short explanation how they're 
 Making Donations
 -------
 
-Donations are optional and we don't want you to feel pressured to send money! But everything may help to improve the our product — and of course it's always a good motivation!
-
-It can be done directly on [Donate Version](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall.donate), [Unlocker](https://play.google.com/store/apps/details?id=dev.ukanth.ufirewall.donatekey) or via below options.
-
-> Paypal - [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6E4VZTULRB8GU) (official PayPal account) - https://www.paypal.me/afwallplus
-
-> Bitcoin Address : bc1q54nf3y9zmdcpasxx9sywkprd6309rfhav3mape
-
-
-
-> Amazon Gift vouchers : cumakt+amazon at gmail.com
-
-Please drop me an mail to (contact @ portgenix.com ) after your donation to get the unlocker APK (closed source for now) with details. I usually respond back within an day ( In worst case please allow 3 working days )
 
 Wiki cloning
 -------
