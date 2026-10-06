@@ -1,5 +1,3 @@
-# Custom Scripts
-
 AFWall+ decides, app by app, who may use Wi-Fi, mobile data, LAN, VPN and so on. That covers most needs. Sometimes you want something the app list can't express:
 
 - "Let every app reach my NAS at 192.168.1.10."
